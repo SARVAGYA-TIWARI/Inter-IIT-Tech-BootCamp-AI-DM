@@ -10,17 +10,6 @@
 
 ---
 
-## 📎 Quick Links
-
-| | Link | Description |
-|--|------|-------------|
-| 🎬 | [Demo Recording](demo/demo_recording.html) | Open in browser — animated 10-turn replay showing short-term & long-term recall |
-| 📄 | [Technical Report](docs/technical_report.pdf) | 4-page PDF: system design, memory architecture, evaluation results |
-| 📘 | [Learning Guide](docs/learning_guide.pdf) | Complete beginner-to-expert guide: what/why/how with real examples |
-
-
----
-
 ## What Is This?
 
 A fully implemented AI Dungeon Master that behaves like a professional tabletop RPG game master. It:
@@ -174,13 +163,13 @@ python3 -m pytest tests/test_all.py -v
 **57 tests** covering all 5 memory layers, the memory manager, and the evaluation framework.
 
 ```
-TestWorkingMemory        8 tests  ✅
-TestEpisodicMemory       8 tests  ✅
-TestSemanticWorldMemory  7 tests  ✅
-TestCharacterMemory     11 tests  ✅
-TestQuestMemory         11 tests  ✅
-TestMemoryManager        7 tests  ✅
-TestEvaluator            5 tests  ✅
+TestWorkingMemory        8 tests  
+TestEpisodicMemory       8 tests  
+TestSemanticWorldMemory  7 tests  
+TestCharacterMemory     11 tests  
+TestQuestMemory         11 tests  
+TestMemoryManager        7 tests  
+TestEvaluator            5 tests  
 ─────────────────────────────────
 Total: 57 passed
 ```
